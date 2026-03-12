@@ -1,0 +1,28 @@
+# Environment variables - NEVER commit this!
+.env
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# ChromaDB vector store (auto-generated)
+embeddings/chroma/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
